@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/nexusai-enterprise.html)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/resume.pdf)",
+      "Bash(kill %1)",
+      "Bash(curl -s -o /dev/null -w \"root=%{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"automation=%{http_code}\\\\n\" \"http://localhost:5173/images/Automation.png\")",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"main=%{http_code}\\\\n\" http://localhost:5173/src/main.jsx)",
+      "Bash(curl -s -o /dev/null -w \"hero=%{http_code}\\\\n\" http://localhost:5173/src/components/Hero.jsx)",
+      "Bash(curl -s -o /dev/null -w \"globe=%{http_code}\\\\n\" http://localhost:5173/src/components/ThreeGlobe.jsx)",
+      "Bash(curl -s http://localhost:5173/src/components/ThreeGlobe.jsx)"
+    ]
+  }
+}
